@@ -6,3 +6,12 @@ coverage/
 *.log
 .env*
 !.env.example
+.zero_bridge_auth.json
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.db
+*.db-wal
+*.db-shm
+

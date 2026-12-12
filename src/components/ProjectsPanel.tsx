@@ -9,6 +9,7 @@ interface ProjectsPanelProps {
   onRunFactoryVideo: (topic: string) => Promise<string | null>;
   onRunProject: (projectId: string) => Promise<void>;
   onInspectProject: (projectId: string) => Promise<{project: ProjectRecord; tasks: TaskRecord[]} | null>;
+  onFetchArtifactText?: (relPath: string) => Promise<string>;
 }
 
 function artifactExtension(relPath: string): string {
@@ -23,6 +24,7 @@ export function ProjectsPanel({
   onRunFactoryVideo,
   onRunProject,
   onInspectProject,
+  onFetchArtifactText,
 }: ProjectsPanelProps) {
   const [title, setTitle] = useState('');
   const [objective, setObjective] = useState('');
@@ -87,8 +89,14 @@ export function ProjectsPanel({
       setPreviewArtifact({path: relPath, ext, textContent: null});
       return;
     }
-    const res = await fetch(`/api/artifact?path=${encodeURIComponent(relPath)}`);
-    const text = res.ok ? await res.text() : `Unable to load ${relPath} (HTTP ${res.status})`;
+    const text = onFetchArtifactText
+      ? await onFetchArtifactText(relPath)
+      : await (async () => {
+          const res = await fetch(`/api/artifact?path=${encodeURIComponent(relPath)}`, {
+            credentials: 'same-origin',
+          });
+          return res.ok ? await res.text() : `Unable to load ${relPath} (HTTP ${res.status})`;
+        })();
     setPreviewArtifact({path: relPath, ext, textContent: text});
   };
 

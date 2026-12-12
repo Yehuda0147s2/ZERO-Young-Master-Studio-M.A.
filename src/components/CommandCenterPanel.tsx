@@ -38,6 +38,7 @@ interface CommandCenterPanelProps {
   onCreateProject: (title: string, objective: string) => Promise<void>;
   onRunProject: (projectId: string) => Promise<void>;
   onInspectProject: (projectId: string) => Promise<{project: ProjectRecord; tasks: TaskRecord[]} | null>;
+  onFetchArtifactText?: (relPath: string) => Promise<string>;
 }
 
 const DEFAULT_DIRECTOR_PROMPT =
@@ -54,6 +55,7 @@ export function CommandCenterPanel({
   onCreateProject,
   onRunProject,
   onInspectProject,
+  onFetchArtifactText,
 }: CommandCenterPanelProps) {
   const [prompt, setPrompt] = useState(DEFAULT_DIRECTOR_PROMPT);
   const [selectedStyle, setSelectedStyle] = useState<string>('');
@@ -134,8 +136,14 @@ export function CommandCenterPanel({
       setPreviewArtifact({path: relPath, ext, textContent: 'Standard MIDI File (SMF Type 1 binary). Use Download to open in any DAW or sequencer.'});
       return;
     }
-    const res = await fetch(`/api/artifact?path=${encodeURIComponent(relPath)}`);
-    const text = res.ok ? await res.text() : `Unable to load ${relPath} (HTTP ${res.status})`;
+    const text = onFetchArtifactText
+      ? await onFetchArtifactText(relPath)
+      : await (async () => {
+          const res = await fetch(`/api/artifact?path=${encodeURIComponent(relPath)}`, {
+            credentials: 'same-origin',
+          });
+          return res.ok ? await res.text() : `Unable to load ${relPath} (HTTP ${res.status})`;
+        })();
     setPreviewArtifact({path: relPath, ext, textContent: text});
   };
 

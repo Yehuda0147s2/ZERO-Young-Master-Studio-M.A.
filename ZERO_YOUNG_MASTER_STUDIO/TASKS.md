@@ -1,5 +1,16 @@
 # TASKS.md — ZERO 2.0 Verification & Backlog Ledger
 
+## Verified v2.0.1 Phase 2 (Branching, Security & Packaging)
+- [x] Stabilization branch `zero-2.0.1-stabilization` created inside `ZERO_YOUNG_MASTER_STUDIO/` preserving `main`
+- [x] Synchronized `2.0.1` metadata across `pyproject.toml`, `core/config.py`, `sbom.json`, `package.json`, `README.md`, and CLI `--version`
+- [x] Complete `setuptools` discovery for all 13 Python packages + `memory/migrations/*.sql` + `agents/prompts/*.md` package data
+- [x] Executable `zero` launchers working from root and external working directories + hardened `.gitignore` & `.env.example`
+- [x] `html.escape(..., quote=True)` escaping across all dynamic values in `ArchitectureStudioPro._render_static_presentation_html`
+- [x] Strict subcommand/option/range/length allowlists in both `src/lib/cliParser.ts` and `cli/main.py`
+- [x] Express bridge hardcoded to `127.0.0.1` default, scrypt + HMAC `HttpOnly` auth, origin checks, rate limiting, security headers, symlink/CSP artifact confinement, and validated `/api/projects`, `/api/agents`, `/api/providers` boundaries
+- [x] Frontend `AuthGate` session management (`401` auto-lock recovery, cookie-backed media streaming, zero `localStorage` tokens)
+- [x] GitHub Actions workflow `.github/workflows/ci.yml` and regression tests in Python & TypeScript
+
 ## Verified v2.0.0 Deliverables
 - [x] SQLite migration `004_v200_ecosystem.sql` (10 new ecosystem tables)
 - [x] `ZeroAgentOrchestrator` DAG execution, schema validation, and `MOBILE` (`workers=1`) vs `DESKTOP` concurrency

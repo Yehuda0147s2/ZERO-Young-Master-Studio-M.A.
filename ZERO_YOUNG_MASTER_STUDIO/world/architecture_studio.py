@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import base64
+import html
 import json
 import struct
 from pathlib import Path
@@ -190,19 +191,23 @@ class ArchitectureStudioPro:
     @staticmethod
     def _render_static_presentation_html(spec: dict[str, Any]) -> str:
         comp = spec["reference_comparison"]
+        esc = lambda val: html.escape(str(val), quote=True)
         floors_html = "".join(
-            f"<li><strong>Level {f['floor_number']}</strong> — {f['program']} ({f['area_sqm']} m² / {f['area_sqft']} sq ft)</li>"
+            f"<li><strong>Level {esc(f['floor_number'])}</strong> — {esc(f['program'])} "
+            f"({esc(f['area_sqm'])} m² / {esc(f['area_sqft'])} sq ft)</li>"
             for f in spec["floors"]
         )
+        missing_html = "".join(f"<li>{esc(m)}</li>" for m in comp["missing"])
         return (
             "<!doctype html><html lang='en'><head><meta charset='utf-8'>"
-            f"<title>{spec['project_name']} — Client Architectural Review</title>"
+            f"<title>{esc(spec['project_name'])} — Client Architectural Review</title>"
             "<style>body{font-family:sans-serif;background:#0f172a;color:#f8fafc;max-width:960px;margin:2rem auto;padding:1rem;}"
             "section{border:1px solid #334155;padding:1rem;margin:1rem 0;background:#1e293b;}</style></head><body>"
-            f"<h1>{spec['project_name']}</h1>"
-            f"<p>Units: {spec['unit']} · Lighting: {spec['lighting_mode']} · Client Approval: {comp['client_approval']['status']}</p>"
+            f"<h1>{esc(spec['project_name'])}</h1>"
+            f"<p>Units: {esc(spec['unit'])} · Lighting: {esc(spec['lighting_mode'])} · "
+            f"Client Approval: {esc(comp['client_approval']['status'])}</p>"
             f"<section><h2>Levels</h2><ul>{floors_html}</ul></section>"
-            f"<section><h2>Missing Items Before Construction</h2><ul>{''.join(f'<li>{m}</li>' for m in comp['missing'])}</ul></section>"
+            f"<section><h2>Missing Items Before Construction</h2><ul>{missing_html}</ul></section>"
             "</body></html>\n"
         )
 

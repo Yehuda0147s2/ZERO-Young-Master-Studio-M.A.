@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "zero-young-master-studio"
-version = "0.1.0"
+version = "2.0.1"
 description = "ZERO — YOUNG MASTER STUDIO: Autonomous Multi-Agent AI Creative Production Platform (CLI Edition)"
 readme = "README.md"
 requires-python = ">=3.11"
@@ -29,8 +29,29 @@ dev = [
 [project.scripts]
 zero = "cli.main:entrypoint"
 
+[tool.setuptools]
+include-package-data = true
+
 [tool.setuptools.packages.find]
-include = ["cli*", "core*", "agents*", "communication*", "memory*"]
+include = [
+  "cli*",
+  "core*",
+  "agents*",
+  "communication*",
+  "memory*",
+  "audio*",
+  "character*",
+  "director*",
+  "factory*",
+  "learning*",
+  "world*",
+  "quality*",
+  "integrations*",
+]
+
+[tool.setuptools.package-data]
+memory = ["migrations/*.sql"]
+agents = ["prompts/*.md"]
 
 [tool.ruff]
 line-length = 100

@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.0.1] — 2026-12-12 (Phase 2 — Branching, Security & Packaging Stabilization)
+### Security & Packaging
+- **Python Packaging & Metadata (`pyproject.toml`, `core/config.py`, `sbom.json`):** Synchronized version `2.0.1` across Python, CycloneDX SBOM, `package.json`, CLI `--version`, and docs; added explicit package discovery for all 13 ZERO modules (`cli` through `integrations`) plus SQL migration (`memory/migrations/*.sql`) and prompt (`agents/prompts/*.md`) package data.
+- **Executable Launchers & Ignore Safety (`./zero`, `ZERO_YOUNG_MASTER_STUDIO/zero`, `.gitignore`, `.env.example`):** Made launchers executable with working-directory-independent path resolution and excluded `.venv/`, `__pycache__/`, `node_modules/`, `dist/`, `build/`, SQLite runtime DB/WAL/SHM files, and `.zero_bridge_auth.json` from source control.
+- **Architecture Studio HTML Escaping (`world/architecture_studio.py`):** Escaped all dynamic HTML text/title/list values in `_render_static_presentation_html` using `html.escape(..., quote=True)`.
+- **Strict CLI Allowlists (`src/lib/cliParser.ts`, `cli/main.py`):** Enforced subcommand/flag allowlists, typed numeric range checks, enum allowlists, argument length limits, shell metacharacter blocking, and secret-flag rejection across both TypeScript and Python CLI boundaries while keeping tested `director produce` alias compatibility.
+- **Express Bridge Hardening (`server.ts`, `src/server/security.ts`, `src/server/app.ts`):** Defaulted bind host to `127.0.0.1`, added scrypt-hashed first-run / env-token studio auth with HMAC-signed `HttpOnly` cookies, multi-hop `X-Forwarded-Proto` TLS handling, origin/CSRF checks, sliding-window rate limits, symlink confinement + sandbox CSP for `/api/artifact`, path-sanitized REST errors, and validated REST boundaries for `/api/projects`, `/api/agents`, and `/api/providers`.
+- **Frontend Auth & CI/CD (`src/components/AuthGate.tsx`, `src/App.tsx`, `.github/workflows/ci.yml`):** Added in-memory session unlock/lock flow, clean `401` re-authentication recovery, and GitHub Actions CI checks for Python tests, wheel discovery, TypeScript checks, Vite build, and dependency audits.
+
 ## [2.0.0] — 2026-12-11 (MASTER UPGRADE 2.0 — Autonomous Production Ecosystem)
 ### Added
 - **25-Agent Collaborating Organization (`agents/specialists.py`, `core/agent_orchestrator_v2.py`):**

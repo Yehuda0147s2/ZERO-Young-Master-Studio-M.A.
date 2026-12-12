@@ -106,4 +106,63 @@ test('allows ZERO 2.0 ecosystem CLI commands', () => {
   }
 });
 
+test('Phase 2 strict subcommand, option, and arity allowlists block invalid syntax', () => {
+  const rejected = [
+    'zero project delete PRJ-1234',
+    'zero ai hack',
+    'zero agents destroy NOVA',
+    'zero status --exec id',
+    'zero project list --shell',
+    'zero director run "Test" --unknown-flag foo',
+    'zero logs --limit',
+    'zero status unexpected_extra_arg',
+    'zero arch demo --cutaway=true',
+    'zero project show',
+    'zero ollama remote configure --remote-token=leak',
+    'zero ollama remote configure --auth-secret xyz',
+    'zero ollama remote configure --api_key=leak',
+    'zero ollama remote configure --prompt-token',
+  ];
+  for (const bad of rejected) {
+    const res = parseSafeZeroCommand(bad);
+    assert.equal(res.ok, false, `Expected strict allowlist rejection for: ${bad}`);
+  }
 
+  const accepted = [
+    ['zero --json logs --limit=10 --level=ERROR', ['--json', 'logs', '--limit=10', '--level=ERROR']],
+    ['zero director run "Build course" --style=professional_teacher', ['director', 'run', 'Build course', '--style=professional_teacher']],
+    ['zero project search --query "AI" --active-only', ['project', 'search', '--query', 'AI', '--active-only']],
+    ['zero ai provider set ollama --fallback llama.cpp', ['ai', 'provider', 'set', 'ollama', '--fallback', 'llama.cpp']],
+    ['zero ollama remote configure --token-env ZERO_OLLAMA_REMOTE_TOKEN', ['ollama', 'remote', 'configure', '--token-env', 'ZERO_OLLAMA_REMOTE_TOKEN']],
+  ] as const;
+
+  for (const [cmd, expected] of accepted) {
+    const res = parseSafeZeroCommand(cmd);
+    assert.equal(res.ok, true, `Expected strict allowlist acceptance for: ${cmd}`);
+    if (res.ok) {
+      assert.deepEqual(res.args, [...expected]);
+    }
+  }
+});
+
+test('Phase 2 typed option rules reject out-of-range numbers, invalid enums, and excessive argument lengths', () => {
+  const invalidTyped = [
+    'zero arch demo --floors 7',
+    'zero arch demo --floors 0',
+    'zero arch demo --floors abc',
+    'zero arch demo --unit px',
+    'zero arch demo --lighting neon',
+    'zero shorts generate PRJ-1234 --aspect 16:9',
+    'zero shorts generate PRJ-1234 --count 5',
+    'zero music compose "Theme" --duration 90',
+    'zero learn course "Math" --difficulty extreme',
+    'zero logs --limit 9999',
+    'zero ai infer local-q4 "hi" --temp 3.5',
+    `zero memory search ${'a'.repeat(550)}`,
+    'zero director run ' + 'a'.repeat(980),
+  ];
+  for (const bad of invalidTyped) {
+    const res = parseSafeZeroCommand(bad);
+    assert.equal(res.ok, false, `Expected typed rule rejection for: ${bad}`);
+  }
+});

@@ -148,7 +148,7 @@ def load_config(root_override: Path | str | None = None) -> ZeroConfig:
     default_concurrency = 1 if device_profile == "MOBILE" else min(2, max(1, cpu_count // 2 or 1))
 
     return ZeroConfig(
-        version="2.0.0",
+        version="2.0.1",
         studio_name="ZERO — YOUNG MASTER STUDIO",
         root_dir=root_dir,
         db_path=db_path,

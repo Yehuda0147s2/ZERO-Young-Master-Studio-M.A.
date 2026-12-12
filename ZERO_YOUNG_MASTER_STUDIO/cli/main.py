@@ -86,7 +86,7 @@ from cli.commands.project import (
 )
 from cli.commands.status import run_config_show, run_logs, run_status
 from cli.commands.world import run_world_characters, run_world_export, run_world_status
-from core.permissions import SecurityViolationError
+from core.permissions import SecurityViolationError, validate_identifier
 from core.task_manager import TaskValidationError
 
 
@@ -94,6 +94,12 @@ def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="zero",
         description="ZERO — YOUNG MASTER STUDIO | Autonomous Multi-Agent Creative Platform (CLI)",
+    )
+    parser.add_argument(
+        "-V",
+        "--version",
+        action="version",
+        version="ZERO — YOUNG MASTER STUDIO 2.0.1",
     )
     parser.add_argument("--json", action="store_true", help="Emit machine-readable JSON output.")
     sub = parser.add_subparsers(dest="command", metavar="COMMAND")
@@ -304,7 +310,7 @@ def build_parser() -> argparse.ArgumentParser:
     # ZERO 2.0 Autonomous Production Ecosystem Commands
     dir_p = sub.add_parser("director", help="14-stage autonomous production director & recovery.")
     dir_sub = dir_p.add_subparsers(dest="director_cmd")
-    dir_run = dir_sub.add_parser("run", help="Run full 14-stage autonomous production from one natural-language request.")
+    dir_run = dir_sub.add_parser("run", aliases=["produce"], help="Run full 14-stage autonomous production from one natural-language request.")
     dir_run.add_argument("request_text", help="Natural-language production request.")
     dir_run.add_argument("--project", dest="project_id", default=None, help="Optional existing project ID.")
     dir_run.add_argument("--style", default=None, help="Optional Young Master presentation style override.")
@@ -382,12 +388,51 @@ def build_parser() -> argparse.ArgumentParser:
     return parser
 
 
+_RANGE_LIMITS: dict[str, tuple[float, float, str]] = {
+    "limit": (1, 500, "--limit"),
+    "count": (1, 4, "--count"),
+    "floors": (1, 6, "--floors"),
+    "duration": (4.0, 45.0, "--duration"),
+    "max_tokens": (1, 32768, "--max-tokens"),
+    "ctx": (256, 131072, "--ctx"),
+    "threads": (1, 128, "--threads"),
+    "timeout": (1, 3600, "--timeout"),
+    "temp": (0.0, 2.0, "--temp"),
+}
+
+
+def _validate_cli_args(args: argparse.Namespace) -> None:
+    """Enforce backend argument type, range, null-byte, and length boundaries independent of UI."""
+    for key, value in vars(args).items():
+        if isinstance(value, str):
+            if "\0" in value:
+                raise SecurityViolationError(f"Null byte rejected in CLI argument {key!r}.")
+            if len(value) > 2000:
+                raise ValueError(f"Argument {key!r} exceeds maximum length of 2000 characters.")
+        if key in _RANGE_LIMITS and value is not None:
+            low, high, flag = _RANGE_LIMITS[key]
+            if float(value) < low or float(value) > high:
+                raise ValueError(f"{flag} must be between {low} and {high} (received {value}).")
+
+    active_floor = getattr(args, "active_floor", None)
+    if active_floor is not None:
+        floors = getattr(args, "floors", 6)
+        if active_floor < 1 or active_floor > floors:
+            raise ValueError(f"--active-floor must be between 1 and {floors} (received {active_floor}).")
+
+    for id_attr in ("project_id", "run_id", "agent_id", "task_id", "template_id"):
+        id_val = getattr(args, id_attr, None)
+        if isinstance(id_val, str) and id_val:
+            validate_identifier(id_val, id_attr)
+
+
 def main(argv: Sequence[str] | None = None) -> int:
     parser = build_parser()
     args = parser.parse_args(argv)
     as_json = bool(getattr(args, "json", False))
 
     try:
+        _validate_cli_args(args)
         cmd = args.command
         if cmd is None or cmd == "help":
             parser.print_help()
@@ -613,7 +658,7 @@ def main(argv: Sequence[str] | None = None) -> int:
             parser.parse_args(["factory", "--help"])
             return 0
         if cmd == "director":
-            if args.director_cmd == "run":
+            if args.director_cmd in ("run", "produce"):
                 return run_director_produce(
                     args.request_text,
                     project_id=args.project_id,

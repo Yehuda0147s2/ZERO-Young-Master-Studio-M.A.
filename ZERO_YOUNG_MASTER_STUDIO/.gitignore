@@ -16,6 +16,13 @@ output/*
 !output/.gitkeep
 projects/*
 !projects/.gitkeep
+dist/
+build/
+node_modules/
+backups/
+.env.*
+!.env.example
+.zero_bridge_auth.json
 .secrets/
 config/providers.json
 
