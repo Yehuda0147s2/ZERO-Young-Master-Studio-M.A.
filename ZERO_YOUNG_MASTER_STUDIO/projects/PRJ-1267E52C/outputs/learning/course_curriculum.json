@@ -1,0 +1,95 @@
+{
+  "course_id": "CRS-5AEEC44F",
+  "project_id": "PRJ-1267E52C",
+  "course_title": "ZERO, create today's professional educational video, make Young Master present i — Studio Course",
+  "target_audience": "Curious adult and high-school learners",
+  "difficulty": "intermediate",
+  "language": "en",
+  "objectives": [
+    "Define the core mechanics and intuition behind ZERO, create today's professional educational video, make Young Master present i.",
+    "Analyze a real-world worked scenario applying ZERO, create today's professional educational video, make Young Master present i.",
+    "Avoid common misconceptions when evaluating ZERO, create today's professional educational video, make Young Master present i claims."
+  ],
+  "modules": [
+    {
+      "module_index": 1,
+      "title": "Foundations & Mental Model",
+      "lessons": [
+        {
+          "lesson_id": "LSN-101",
+          "title": "Foundations & Mental Model: ZERO, create today's professional educational video, make Young Master present i",
+          "pedagogical_explanation": "Generated educational framing (distinct from verified claims): This lesson builds intuition for foundations & mental model in ZERO, create today's professional educational video, make Young Master present i.",
+          "worked_example": "Guided walkthrough applying Core Intuition, Key Building Blocks to a concrete ZERO, create today's professional educational video, make Young Master present i problem.",
+          "diagram_svg": "projects/PRJ-1267E52C/outputs/learning/module_1_diagram.svg",
+          "quiz": [
+            {
+              "question": "Which principle best strengthens reliability in Foundations & Mental Model?",
+              "options": [
+                "Verify assumptions against concrete evidence",
+                "Skip validation steps to finish faster",
+                "Mix unverified guesses into factual citations"
+              ],
+              "answer_index": 0
+            }
+          ],
+          "revision_exercise": "Summarize Foundations & Mental Model in three sentences using one concrete example.",
+          "narration_cue": "Welcome to Module 1. Today we unpack Foundations & Mental Model with clear visual milestones."
+        }
+      ]
+    },
+    {
+      "module_index": 2,
+      "title": "Applied Mechanics & Practice",
+      "lessons": [
+        {
+          "lesson_id": "LSN-201",
+          "title": "Applied Mechanics & Practice: ZERO, create today's professional educational video, make Young Master present i",
+          "pedagogical_explanation": "Generated educational framing (distinct from verified claims): This lesson builds intuition for applied mechanics & practice in ZERO, create today's professional educational video, make Young Master present i.",
+          "worked_example": "Guided walkthrough applying Worked Example, Failure Modes to a concrete ZERO, create today's professional educational video, make Young Master present i problem.",
+          "diagram_svg": "projects/PRJ-1267E52C/outputs/learning/module_2_diagram.svg",
+          "quiz": [
+            {
+              "question": "Which principle best strengthens reliability in Applied Mechanics & Practice?",
+              "options": [
+                "Verify assumptions against concrete evidence",
+                "Skip validation steps to finish faster",
+                "Mix unverified guesses into factual citations"
+              ],
+              "answer_index": 0
+            }
+          ],
+          "revision_exercise": "Summarize Applied Mechanics & Practice in three sentences using one concrete example.",
+          "narration_cue": "Welcome to Module 2. Today we unpack Applied Mechanics & Practice with clear visual milestones."
+        }
+      ]
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "CLM-01",
+      "statement": "ZERO, create today's professional educational video, make Young Master present i systems separate structured inputs, deterministic rules or learned weights, and evaluation metrics.",
+      "status": "verified_domain_principle",
+      "citation": "Standard Computer Science & Pedagogy Curricula (local offline reference)"
+    },
+    {
+      "claim_id": "CLM-02",
+      "statement": "Explicit human verification checkpoints prevent cascading hallucinated or uncalibrated outputs.",
+      "status": "verified_domain_principle",
+      "citation": "ZERO 2.0 Epistemic Safety Specification §7"
+    }
+  ],
+  "adaptive_notes": [
+    {
+      "concept": "professional",
+      "complexity_flag": "high",
+      "remediation_strategy": "Use concrete everyday analogy + visual 3-step SVG diagram before formal definitions.",
+      "simplified_explanation": "Think of ZERO, create today's professional educational video, make Young Master present i like a workshop where clear inputs pass through small specialized stations."
+    }
+  ],
+  "epistemic_separation": {
+    "factual_claims_count": 2,
+    "generated_explanations_labeled": true
+  },
+  "video_link": "projects/PRJ-1267E52C/outputs/06_master_video.mp4",
+  "created_at": "2026-12-12T07:24:24.009027+00:00"
+}

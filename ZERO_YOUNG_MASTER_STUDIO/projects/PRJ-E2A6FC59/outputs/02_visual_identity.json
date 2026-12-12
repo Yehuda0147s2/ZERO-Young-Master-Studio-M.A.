@@ -1,0 +1,18 @@
+{
+  "project_id": "PRJ-E2A6FC59",
+  "designer": "PIXEL",
+  "generated_at": "2026-12-10T23:40:32.518912+00:00",
+  "palette": {
+    "canvas": "#0F172A",
+    "surface": "#1E293B",
+    "accent": "#D4A017",
+    "ink": "#F8FAFC"
+  },
+  "young_master_wardrobe_lock": {
+    "jacket": "royal blue and gold trim",
+    "shirt": "matte black",
+    "trousers": "dark charcoal",
+    "footwear": "clean sneakers",
+    "eyewear": "dark-framed glasses"
+  }
+}

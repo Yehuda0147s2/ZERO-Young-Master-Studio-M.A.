@@ -1,0 +1,20 @@
+{
+  "project_id": "PRJ-E2A6FC59",
+  "publisher": "PUBLISHER",
+  "prepared_at": "2026-12-10T23:40:34.390831+00:00",
+  "public_publish_authorized": false,
+  "authorization_required_note": "Explicit user authorization is mandatory before external publishing.",
+  "creator_identity": "YOUNG_MASTER",
+  "title": "Build an AI education module",
+  "description": "Educational production by ZERO — YOUNG MASTER STUDIO: Build an AI education module",
+  "hashtags": [
+    "#YoungMasterStudio",
+    "#OpenSourceAI",
+    "#Education"
+  ],
+  "export_formats": [
+    "activitypub_bundle",
+    "local_archive"
+  ],
+  "qa_report": "projects/PRJ-E2A6FC59/outputs/07_qa_report.json"
+}

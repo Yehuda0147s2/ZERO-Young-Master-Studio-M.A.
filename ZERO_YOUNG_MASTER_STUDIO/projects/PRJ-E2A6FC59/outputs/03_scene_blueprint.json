@@ -1,0 +1,34 @@
+{
+  "project_id": "PRJ-E2A6FC59",
+  "architect": "ATLAS",
+  "generated_at": "2026-12-10T23:40:32.567756+00:00",
+  "environment": "ZERO_HQ_LECTURE_STAGE",
+  "objective": "Build an AI education module",
+  "render_profile": "mobile_friendly_gltf",
+  "gltf_scene": "projects/PRJ-E2A6FC59/outputs/03_studio_scene.gltf",
+  "gltf_stats": {
+    "gltf_version": "2.0",
+    "nodes_count": 39,
+    "meshes_count": 18,
+    "materials_count": 17,
+    "buffer_bytes": 11664,
+    "rooms_count": 10
+  },
+  "lighting": {
+    "key": "warm_studio_3200K",
+    "fill": "cool_slate_5600K",
+    "shadows": "pcf_soft"
+  },
+  "permanent_cast": [
+    {
+      "character_id": "YOUNG_MASTER",
+      "age": 28,
+      "appearance": "short black curly hair, glasses, goatee, blue and gold jacket, black shirt, dark trousers, sneakers",
+      "position": [
+        0.0,
+        0.36,
+        0.0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "project_id": "PRJ-D250222B",
+  "director": "MOTION",
+  "generated_at": "2026-12-10T22:09:03.556694+00:00",
+  "fps": 30,
+  "character": "YOUNG_MASTER",
+  "cues": [
+    {
+      "t_sec": 0.0,
+      "action": "IDLE_TO_PRESENTING",
+      "camera": "medium_shot"
+    },
+    {
+      "t_sec": 2.5,
+      "action": "SPEAKING_GESTURE_EXPLAIN",
+      "camera": "slow_push_in"
+    },
+    {
+      "t_sec": 12.0,
+      "action": "POINT_AT_VISUAL_BOARD",
+      "camera": "two_shot_board"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "ZERO — YOUNG MASTER STUDIO",
+  "description": "Autonomous multi-agent AI creative production platform and CLI system built with an open-source-first, local-first architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

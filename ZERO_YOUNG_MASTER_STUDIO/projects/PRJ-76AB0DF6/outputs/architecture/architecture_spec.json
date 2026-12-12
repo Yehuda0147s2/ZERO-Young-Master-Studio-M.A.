@@ -1,0 +1,327 @@
+{
+  "project_name": "Civic Learning Pavilion",
+  "unit": "m",
+  "lighting_mode": "sunset",
+  "lighting": {
+    "sky_hex": "#1F1629",
+    "sun_hex": "#FB923C",
+    "sun_intensity": 1.65,
+    "ambient_hex": "#64748B"
+  },
+  "cutaway_enabled": true,
+  "active_floor": null,
+  "primary_material": {
+    "label": "Travertine Stone",
+    "hex": "#D6CFC2",
+    "roughness": 0.72,
+    "metalness": 0.04
+  },
+  "material_library": {
+    "travertine_stone": {
+      "label": "Travertine Stone",
+      "hex": "#D6CFC2",
+      "roughness": 0.72,
+      "metalness": 0.04
+    },
+    "warm_oak": {
+      "label": "Warm Architectural Oak",
+      "hex": "#8B5E3C",
+      "roughness": 0.62,
+      "metalness": 0.05
+    },
+    "brushed_steel": {
+      "label": "Brushed Steel",
+      "hex": "#94A3B8",
+      "roughness": 0.28,
+      "metalness": 0.85
+    },
+    "architectural_glass": {
+      "label": "Glazed Curtain Wall",
+      "hex": "#7DD3FC",
+      "roughness": 0.14,
+      "metalness": 0.15
+    },
+    "dark_basalt": {
+      "label": "Dark Basalt Concrete",
+      "hex": "#334155",
+      "roughness": 0.78,
+      "metalness": 0.08
+    }
+  },
+  "dimensions_m": {
+    "width": 14.0,
+    "depth": 10.0,
+    "floor_height": 3.4,
+    "total_height": 10.2
+  },
+  "dimensions_display": {
+    "width": "14.0 m",
+    "depth": "10.0 m",
+    "total_height": "10.2 m"
+  },
+  "floors": [
+    {
+      "floor_number": 1,
+      "elevation_y_m": 0.0,
+      "elevation_label": "0.0 m",
+      "ceiling_height_label": "3.4 m",
+      "area_sqm": 140.0,
+      "area_sqft": 1506.9,
+      "program": "Public Lobby & Auditorium",
+      "visible": true,
+      "cutaway_open": true,
+      "interior_furnishings": [
+        {
+          "item": "central_table",
+          "pos": [
+            0.0,
+            0.4,
+            0.0
+          ]
+        },
+        {
+          "item": "acoustic_wall_baffle",
+          "pos": [
+            -4.8999999999999995,
+            1.4,
+            -3.5
+          ]
+        }
+      ]
+    },
+    {
+      "floor_number": 2,
+      "elevation_y_m": 3.4,
+      "elevation_label": "3.4 m",
+      "ceiling_height_label": "3.4 m",
+      "area_sqm": 140.0,
+      "area_sqft": 1506.9,
+      "program": "Collaborative Studios & Classrooms",
+      "visible": true,
+      "cutaway_open": true,
+      "interior_furnishings": [
+        {
+          "item": "central_table",
+          "pos": [
+            0.0,
+            3.8,
+            0.0
+          ]
+        },
+        {
+          "item": "acoustic_wall_baffle",
+          "pos": [
+            -4.8999999999999995,
+            4.8,
+            -3.5
+          ]
+        }
+      ]
+    },
+    {
+      "floor_number": 3,
+      "elevation_y_m": 6.8,
+      "elevation_label": "6.8 m",
+      "ceiling_height_label": "3.4 m",
+      "area_sqm": 140.0,
+      "area_sqft": 1506.9,
+      "program": "Sky Terrace & Observation Gallery",
+      "visible": true,
+      "cutaway_open": true,
+      "interior_furnishings": [
+        {
+          "item": "central_table",
+          "pos": [
+            0.0,
+            7.2,
+            0.0
+          ]
+        },
+        {
+          "item": "acoustic_wall_baffle",
+          "pos": [
+            -4.8999999999999995,
+            8.2,
+            -3.5
+          ]
+        }
+      ]
+    }
+  ],
+  "exterior_landscaping": [
+    {
+      "kind": "courtyard_tree",
+      "pos": [
+        -10.08,
+        0.0,
+        5.5
+      ]
+    },
+    {
+      "kind": "courtyard_tree",
+      "pos": [
+        10.08,
+        0.0,
+        5.5
+      ]
+    },
+    {
+      "kind": "approach_walkway",
+      "pos": [
+        0.0,
+        0.02,
+        8.5
+      ],
+      "width_m": 3.4,
+      "length_m": 8.0
+    },
+    {
+      "kind": "reflecting_pool",
+      "pos": [
+        10.92,
+        0.03,
+        -2.5
+      ],
+      "width_m": 4.2,
+      "length_m": 5.5
+    }
+  ],
+  "interactive_labels": [
+    {
+      "id": "LBL-F1",
+      "title": "Level 1: Public Lobby & Auditorium",
+      "position": [
+        -5.88,
+        1.8,
+        5.2
+      ],
+      "dimension_text": "14.0 m x 10.0 m"
+    },
+    {
+      "id": "LBL-F2",
+      "title": "Level 2: Collaborative Studios & Classrooms",
+      "position": [
+        -5.88,
+        5.2,
+        5.2
+      ],
+      "dimension_text": "14.0 m x 10.0 m"
+    },
+    {
+      "id": "LBL-F3",
+      "title": "Level 3: Sky Terrace & Observation Gallery",
+      "position": [
+        -5.88,
+        8.6,
+        5.2
+      ],
+      "dimension_text": "14.0 m x 10.0 m"
+    }
+  ],
+  "camera_bookmarks": [
+    {
+      "id": "exterior_iso",
+      "label": "Exterior 3/4",
+      "position": [
+        22.0,
+        14.0,
+        22.0
+      ],
+      "target": [
+        0.0,
+        4.199999999999999,
+        0.0
+      ]
+    },
+    {
+      "id": "cutaway_section",
+      "label": "Section Cutaway",
+      "position": [
+        0.0,
+        15.3,
+        19.0
+      ],
+      "target": [
+        0.0,
+        3.3000000000000003,
+        0.0
+      ]
+    },
+    {
+      "id": "courtyard_human",
+      "label": "Pedestrian Approach",
+      "position": [
+        5.5,
+        2.1,
+        16.5
+      ],
+      "target": [
+        0.0,
+        2.2,
+        0.0
+      ]
+    },
+    {
+      "id": "rooftop_tour",
+      "label": "Roof Terrace",
+      "position": [
+        -12.0,
+        15.7,
+        -11.0
+      ],
+      "target": [
+        0.0,
+        7.139999999999999,
+        0.0
+      ]
+    }
+  ],
+  "reference_comparison": {
+    "project_name": "Civic Learning Pavilion",
+    "verified": [
+      {
+        "item": "Gross floor footprint",
+        "value": "14.0 m x 10.0 m",
+        "source": "Parametric geometry input"
+      },
+      {
+        "item": "Floor count",
+        "value": "3 levels (420.0 m\u00b2 total)",
+        "source": "Architectural generator"
+      },
+      {
+        "item": "Primary facade material",
+        "value": "Travertine Stone",
+        "source": "Material library selection"
+      }
+    ],
+    "estimated": [
+      {
+        "item": "Peak daylight occupant capacity",
+        "value": "~64 occupants",
+        "basis": "6.5 m\u00b2/person studio planning ratio"
+      },
+      {
+        "item": "Glazing-to-wall ratio",
+        "value": "38%",
+        "basis": "Parametric curtain wall bay spacing"
+      }
+    ],
+    "missing": [
+      "Site geotechnical soil bearing test",
+      "Local municipality zoning setback survey",
+      "Stamped structural MEP load calculations"
+    ],
+    "assumptions": [
+      "Uniform floor-to-floor height assumed at 3.4 m",
+      "Level ground pad at 0.0 m datum elevation"
+    ],
+    "client_approval": {
+      "status": "PENDING_CLIENT_APPROVAL",
+      "approved": false,
+      "reviewer": null,
+      "notes": "Interactive 3D cutaway ready for client design review before permitting."
+    }
+  },
+  "gltf_path": "projects/PRJ-76AB0DF6/outputs/architecture/architecture_model.gltf"
+}

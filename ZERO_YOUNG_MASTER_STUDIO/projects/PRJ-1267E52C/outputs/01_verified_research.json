@@ -1,0 +1,18 @@
+{
+  "topic": "ZERO, create today's professional educational video, make Young Master present it, compose the soundtrack, generate three Shorts, and prepare everything for review.",
+  "verified_claims": [
+    {
+      "id": "FACT-01",
+      "claim": "Structured modular pipelines separate research verification from creative narration.",
+      "citation": "ZERO 2.0 Epistemic Safety Policy §3"
+    },
+    {
+      "id": "FACT-02",
+      "claim": "Consistent presenter identity across scenes improves viewer retention and comprehension.",
+      "citation": "Instructional Design Reference Ledger"
+    }
+  ],
+  "pedagogical_interpretations": [
+    "Suggested framing aligns 3-minute lesson pacing with concrete examples."
+  ]
+}

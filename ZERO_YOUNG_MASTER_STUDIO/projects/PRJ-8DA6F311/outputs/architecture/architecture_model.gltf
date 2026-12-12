@@ -1,0 +1,243 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "ZERO 2.0 ArchitectureStudioPro"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Civic Learning Pavilion",
+      "nodes": [
+        6
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Slab_Level_1",
+      "mesh": 0,
+      "translation": [
+        0.0,
+        0.14,
+        0.0
+      ]
+    },
+    {
+      "name": "Mass_Level_1",
+      "mesh": 1,
+      "translation": [
+        0.0,
+        1.7,
+        0.0
+      ]
+    },
+    {
+      "name": "Slab_Level_2",
+      "mesh": 0,
+      "translation": [
+        0.0,
+        3.54,
+        0.0
+      ]
+    },
+    {
+      "name": "Mass_Level_2",
+      "mesh": 1,
+      "translation": [
+        0.0,
+        5.1,
+        0.0
+      ]
+    },
+    {
+      "name": "Slab_Level_3",
+      "mesh": 0,
+      "translation": [
+        0.0,
+        6.9399999999999995,
+        0.0
+      ]
+    },
+    {
+      "name": "Mass_Level_3",
+      "mesh": 1,
+      "translation": [
+        0.0,
+        8.5,
+        0.0
+      ]
+    },
+    {
+      "name": "ARCHITECTURE_STUDIO_PRO",
+      "children": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "extras": {
+        "project_name": "Civic Learning Pavilion"
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "FloorSlab",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1
+          },
+          "indices": 2,
+          "material": 1
+        }
+      ]
+    },
+    {
+      "name": "CoreMass",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 3,
+            "NORMAL": 4
+          },
+          "indices": 5,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Facade",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.8392,
+          0.8118,
+          0.7608,
+          1.0
+        ],
+        "metallicFactor": 0.08,
+        "roughnessFactor": 0.7
+      }
+    },
+    {
+      "name": "Slab",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.2,
+          0.2549,
+          0.3333,
+          1.0
+        ],
+        "metallicFactor": 0.15,
+        "roughnessFactor": 0.65
+      }
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC3",
+      "min": [
+        -7.0,
+        -0.14,
+        -5.0
+      ],
+      "max": [
+        7.0,
+        0.14,
+        5.0
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5123,
+      "count": 36,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC3",
+      "min": [
+        -6.16,
+        -1.525,
+        -4.4
+      ],
+      "max": [
+        6.16,
+        1.525,
+        4.4
+      ]
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 36,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 288,
+      "byteLength": 288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 576,
+      "byteLength": 72,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 648,
+      "byteLength": 288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 936,
+      "byteLength": 288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1224,
+      "byteLength": 72,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 1296,
+      "uri": "data:application/octet-stream;base64,AADgwClcD74AAKBAAADgQClcD74AAKBAAADgQClcDz4AAKBAAADgwClcDz4AAKBAAADgQClcD74AAKDAAADgwClcD74AAKDAAADgwClcDz4AAKDAAADgQClcDz4AAKDAAADgQClcD74AAKBAAADgQClcD74AAKDAAADgQClcDz4AAKDAAADgQClcDz4AAKBAAADgwClcD74AAKDAAADgwClcD74AAKBAAADgwClcDz4AAKBAAADgwClcDz4AAKDAAADgwClcDz4AAKBAAADgQClcDz4AAKBAAADgQClcDz4AAKDAAADgwClcDz4AAKDAAADgwClcD74AAKDAAADgQClcD74AAKDAAADgQClcD74AAKBAAADgwClcD74AAKBAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIC/AAAAAAAAAAAAAIC/AAAAAAAAAAAAAIC/AAAAAAAAAAAAAIC/AACAPwAAAAAAAAAAAACAPwAAAAAAAAAAAACAPwAAAAAAAAAAAACAPwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAAAAAAAAgD8AAAAAAAAAAAAAgD8AAAAAAAAAAAAAgD8AAAAAAAAAAAAAgD8AAAAAAAAAAAAAgL8AAAAAAAAAAAAAgL8AAAAAAAAAAAAAgL8AAAAAAAAAAAAAgL8AAAAAAAABAAIAAAACAAMABAAFAAYABAAGAAcACAAJAAoACAAKAAsADAANAA4ADAAOAA8AEAARABIAEAASABMAFAAVABYAFAAWABcAuB7FwDMzw7/NzIxAuB7FQDMzw7/NzIxAuB7FQDMzwz/NzIxAuB7FwDMzwz/NzIxAuB7FQDMzw7/NzIzAuB7FwDMzw7/NzIzAuB7FwDMzwz/NzIzAuB7FQDMzwz/NzIzAuB7FQDMzw7/NzIxAuB7FQDMzw7/NzIzAuB7FQDMzwz/NzIzAuB7FQDMzwz/NzIxAuB7FwDMzw7/NzIzAuB7FwDMzw7/NzIxAuB7FwDMzwz/NzIxAuB7FwDMzwz/NzIzAuB7FwDMzwz/NzIxAuB7FQDMzwz/NzIxAuB7FQDMzwz/NzIzAuB7FwDMzwz/NzIzAuB7FwDMzw7/NzIzAuB7FQDMzw7/NzIzAuB7FQDMzw7/NzIxAuB7FwDMzw7/NzIxAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIC/AAAAAAAAAAAAAIC/AAAAAAAAAAAAAIC/AAAAAAAAAAAAAIC/AACAPwAAAAAAAAAAAACAPwAAAAAAAAAAAACAPwAAAAAAAAAAAACAPwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAAAAAAAAgD8AAAAAAAAAAAAAgD8AAAAAAAAAAAAAgD8AAAAAAAAAAAAAgD8AAAAAAAAAAAAAgL8AAAAAAAAAAAAAgL8AAAAAAAAAAAAAgL8AAAAAAAAAAAAAgL8AAAAAAAABAAIAAAACAAMABAAFAAYABAAGAAcACAAJAAoACAAKAAsADAANAA4ADAAOAA8AEAARABIAEAASABMAFAAVABYAFAAWABcA"
+    }
+  ]
+}

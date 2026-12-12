@@ -1,0 +1,7 @@
+1
+00:00:00,000 --> 00:00:05,000
+Welcome to Young Master Studio: Create a Hebrew educational video about artificial intelligence
+
+2
+00:00:05,000 --> 00:00:10,000
+‫ברוכים הבאים לסטודיו יאנג מאסטר: Create a Hebrew educational video about artificial intelligence‬

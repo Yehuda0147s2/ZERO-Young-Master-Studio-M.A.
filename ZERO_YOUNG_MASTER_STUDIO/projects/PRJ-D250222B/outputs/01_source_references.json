@@ -1,0 +1,15 @@
+{
+  "project_id": "PRJ-D250222B",
+  "topic": "Create a Hebrew educational video about artificial intelligence",
+  "prepared_by": "NOVA",
+  "generated_at": "2026-12-10T22:09:03.430738+00:00",
+  "verification_status": "local_seed_verified",
+  "sources": [
+    {
+      "id": "SRC-01",
+      "title": "Foundational Educational Outline: Create a Hebrew educational video about artificial intelligence",
+      "license": "Original Studio Synthesis",
+      "access_policy": "permitted"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "project_id": "PRJ-D250222B",
+  "inspector": "SENTINEL",
+  "inspected_at": "2026-12-10T22:09:03.666231+00:00",
+  "passed": true,
+  "checks": [
+    {
+      "key": "production_plan_path",
+      "path": "projects/PRJ-D250222B/outputs/00_production_plan.json",
+      "bytes": 541,
+      "ok": true
+    },
+    {
+      "key": "research_brief_path",
+      "path": "projects/PRJ-D250222B/outputs/01_research_brief.md",
+      "bytes": 852,
+      "ok": true
+    },
+    {
+      "key": "source_references_path",
+      "path": "projects/PRJ-D250222B/outputs/01_source_references.json",
+      "bytes": 491,
+      "ok": true
+    },
+    {
+      "key": "visual_identity_path",
+      "path": "projects/PRJ-D250222B/outputs/02_visual_identity.json",
+      "bytes": 442,
+      "ok": true
+    },
+    {
+      "key": "scene_blueprint_path",
+      "path": "projects/PRJ-D250222B/outputs/03_scene_blueprint.json",
+      "bytes": 674,
+      "ok": true
+    },
+    {
+      "key": "animation_timeline_path",
+      "path": "projects/PRJ-D250222B/outputs/04_animation_timeline.json",
+      "bytes": 490,
+      "ok": true
+    },
+    {
+      "key": "narration_script_path",
+      "path": "projects/PRJ-D250222B/outputs/05_narration_script.md",
+      "bytes": 534,
+      "ok": true
+    },
+    {
+      "key": "subtitles_srt_path",
+      "path": "projects/PRJ-D250222B/outputs/05_subtitles.srt",
+      "bytes": 291,
+      "ok": true
+    },
+    {
+      "key": "edit_manifest_path",
+      "path": "projects/PRJ-D250222B/outputs/06_edit_manifest.json",
+      "bytes": 637,
+      "ok": true
+    }
+  ],
+  "defects": []
+}

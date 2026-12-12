@@ -1,0 +1,25 @@
+{
+  "project_id": "PRJ-D250222B",
+  "architect": "ATLAS",
+  "generated_at": "2026-12-10T22:09:03.519766+00:00",
+  "environment": "ZERO_HQ_LECTURE_STAGE",
+  "objective": "Create a Hebrew educational video about artificial intelligence",
+  "render_profile": "mobile_friendly_glb",
+  "lighting": {
+    "key": "warm_studio_3200K",
+    "fill": "cool_slate_5600K",
+    "shadows": "pcf_soft"
+  },
+  "permanent_cast": [
+    {
+      "character_id": "YOUNG_MASTER",
+      "age": 28,
+      "appearance": "short black curly hair, glasses, goatee, blue and gold jacket, black shirt, dark trousers, sneakers",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}

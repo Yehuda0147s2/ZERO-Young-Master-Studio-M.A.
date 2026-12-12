@@ -1,0 +1,20 @@
+{
+  "project_id": "PRJ-D250222B",
+  "publisher": "PUBLISHER",
+  "prepared_at": "2026-12-10T22:09:03.704263+00:00",
+  "public_publish_authorized": false,
+  "authorization_required_note": "Explicit user authorization is mandatory before external publishing.",
+  "creator_identity": "YOUNG_MASTER",
+  "title": "Create a Hebrew educational video about artificial intelligence",
+  "description": "Educational production by ZERO — YOUNG MASTER STUDIO: Create a Hebrew educational video about artificial intelligence",
+  "hashtags": [
+    "#YoungMasterStudio",
+    "#OpenSourceAI",
+    "#Education"
+  ],
+  "export_formats": [
+    "activitypub_bundle",
+    "local_archive"
+  ],
+  "qa_report": "projects/PRJ-D250222B/outputs/07_qa_report.json"
+}

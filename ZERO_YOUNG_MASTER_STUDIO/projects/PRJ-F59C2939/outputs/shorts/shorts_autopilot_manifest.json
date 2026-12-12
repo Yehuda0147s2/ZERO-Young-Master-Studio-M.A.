@@ -1,0 +1,122 @@
+{
+  "project_id": "PRJ-F59C2939",
+  "variation_count": 3,
+  "human_review_required": true,
+  "public_publish_authorized": false,
+  "variations": [
+    {
+      "short_id": "SHRT-YOUTUBE_SHORTS",
+      "platform": "YouTube Shorts",
+      "slug": "youtube_shorts",
+      "aspect_ratio": "9:16",
+      "resolution": "720x1280",
+      "hook": "3 insights from ZERO, create today's professiona you can apply immediately",
+      "shortened_script": "HOOK: 3 insights from ZERO, create today's professiona you can apply immediately. Welcome back to ZERO Studio. Today Young Master unpacks ZERO, create today's professional educational video, make Young Master p. Let's inspect the architecture diagram, trace real data flows, and separate verified facts from commentary. SAVE FOR REVIEW.",
+      "selected_scenes": [
+        "SCN-01",
+        "SCN-02"
+      ],
+      "caption_safe_area": {
+        "top_px": 140,
+        "bottom_px": 260,
+        "left_px": 48,
+        "right_px": 110
+      },
+      "title": "ZERO, create today's professional educational video, make Young  \u2014 YouTube Shorts Edition",
+      "description": "ZERO, create today's professional educational video, make Young Master present it, compose the soundtrack, generate three Shorts, and prepare everything for review.\n\nPresented by Young Master \u00b7 Generated offline by ZERO 2.0.",
+      "hashtags": [
+        "#YoungMasterStudio",
+        "#OpenSourceAI",
+        "#Education"
+      ],
+      "thumbnail_path": "projects/PRJ-F59C2939/outputs/shorts/youtube_shorts_thumb.svg",
+      "video_path": "projects/PRJ-F59C2939/outputs/shorts/youtube_shorts_9x16.mp4",
+      "music_cue": "projects/PRJ-F59C2939/outputs/06_soundtrack_master.wav",
+      "scene_hash": "b36a432f66685ebc",
+      "render_status": {
+        "rendered": true,
+        "reused_cached_render": false,
+        "resolution": "720x1280",
+        "bytes": 86693
+      },
+      "approval_status": "PENDING_REVIEW",
+      "public_publish_authorized": false
+    },
+    {
+      "short_id": "SHRT-INSTAGRAM_REELS",
+      "platform": "Instagram Reels",
+      "slug": "instagram_reels",
+      "aspect_ratio": "9:16",
+      "resolution": "720x1280",
+      "hook": "Why ZERO, create today's professiona changes how modern teams build",
+      "shortened_script": "HOOK: Why ZERO, create today's professiona changes how modern teams build. Let's inspect the architecture diagram, trace real data flows, and separate verified facts from commentary. Let's inspect the architecture diagram, trace real data flows, and separate verified facts from commentary. SAVE FOR REVIEW.",
+      "selected_scenes": [
+        "SCN-02",
+        "SCN-03"
+      ],
+      "caption_safe_area": {
+        "top_px": 160,
+        "bottom_px": 290,
+        "left_px": 48,
+        "right_px": 120
+      },
+      "title": "ZERO, create today's professional educational video, make Young  \u2014 Instagram Reels Edition",
+      "description": "ZERO, create today's professional educational video, make Young Master present it, compose the soundtrack, generate three Shorts, and prepare everything for review.\n\nPresented by Young Master \u00b7 Generated offline by ZERO 2.0.",
+      "hashtags": [
+        "#YoungMasterStudio",
+        "#OpenSourceAI",
+        "#Education"
+      ],
+      "thumbnail_path": "projects/PRJ-F59C2939/outputs/shorts/instagram_reels_thumb.svg",
+      "video_path": "projects/PRJ-F59C2939/outputs/shorts/instagram_reels_9x16.mp4",
+      "music_cue": "projects/PRJ-F59C2939/outputs/06_soundtrack_master.wav",
+      "scene_hash": "88890609083b9d7d",
+      "render_status": {
+        "rendered": true,
+        "reused_cached_render": false,
+        "resolution": "720x1280",
+        "bytes": 87672
+      },
+      "approval_status": "PENDING_REVIEW",
+      "public_publish_authorized": false
+    },
+    {
+      "short_id": "SHRT-TIKTOK",
+      "platform": "TikTok",
+      "slug": "tiktok",
+      "aspect_ratio": "9:16",
+      "resolution": "720x1280",
+      "hook": "The visual breakdown of ZERO, create today's professiona in 30 seconds",
+      "shortened_script": "HOOK: The visual breakdown of ZERO, create today's professiona in 30 seconds. Let's inspect the architecture diagram, trace real data flows, and separate verified facts from commentary. To recap: verification gates, clear structure, and deliberate audio pacing turn ideas into master-grade lessons. SAVE FOR REVIEW.",
+      "selected_scenes": [
+        "SCN-03",
+        "SCN-04"
+      ],
+      "caption_safe_area": {
+        "top_px": 150,
+        "bottom_px": 310,
+        "left_px": 48,
+        "right_px": 130
+      },
+      "title": "ZERO, create today's professional educational video, make Young  \u2014 TikTok Edition",
+      "description": "ZERO, create today's professional educational video, make Young Master present it, compose the soundtrack, generate three Shorts, and prepare everything for review.\n\nPresented by Young Master \u00b7 Generated offline by ZERO 2.0.",
+      "hashtags": [
+        "#YoungMasterStudio",
+        "#OpenSourceAI",
+        "#Education"
+      ],
+      "thumbnail_path": "projects/PRJ-F59C2939/outputs/shorts/tiktok_thumb.svg",
+      "video_path": "projects/PRJ-F59C2939/outputs/shorts/tiktok_9x16.mp4",
+      "music_cue": "projects/PRJ-F59C2939/outputs/06_soundtrack_master.wav",
+      "scene_hash": "67df73288738d7de",
+      "render_status": {
+        "rendered": true,
+        "reused_cached_render": false,
+        "resolution": "720x1280",
+        "bytes": 83407
+      },
+      "approval_status": "PENDING_REVIEW",
+      "public_publish_authorized": false
+    }
+  ]
+}

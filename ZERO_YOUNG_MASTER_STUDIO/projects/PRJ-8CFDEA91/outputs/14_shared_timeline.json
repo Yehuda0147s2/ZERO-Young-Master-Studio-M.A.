@@ -1,0 +1,111 @@
+{
+  "timeline_id": "TL-EFEDF283",
+  "project_id": "PRJ-8CFDEA91",
+  "title": "ZERO, create today's professional educational video, make Young Master present it, compose the s",
+  "objective": "ZERO, create today's professional educational video, make Young Master present it, compose the soundtrack, generate three Shorts, and prepare everything for review.",
+  "audience": "Modern STEM & creative learners",
+  "language": "en",
+  "rtl": false,
+  "duration_seconds": 12.0,
+  "tracks": {
+    "scenes": [
+      {
+        "scene_id": "SCN-01",
+        "beat_type": "intro",
+        "title": "Opening Hook",
+        "duration_seconds": 3.0,
+        "has_diagram": false,
+        "narration": "Welcome back to ZERO Studio. Today Young Master unpacks ZERO, create today's professional educational video, make Young Master p."
+      },
+      {
+        "scene_id": "SCN-02",
+        "beat_type": "diagram",
+        "title": "Visual Architecture",
+        "duration_seconds": 3.5,
+        "has_diagram": true,
+        "narration": "Let's inspect the architecture diagram, trace real data flows, and separate verified facts from commentary."
+      },
+      {
+        "scene_id": "SCN-03",
+        "beat_type": "key_fact",
+        "title": "Verified Insights",
+        "duration_seconds": 3.0,
+        "has_diagram": true,
+        "narration": "Let's inspect the architecture diagram, trace real data flows, and separate verified facts from commentary."
+      },
+      {
+        "scene_id": "SCN-04",
+        "beat_type": "outro",
+        "title": "Recap & Next Action",
+        "duration_seconds": 2.5,
+        "has_diagram": false,
+        "narration": "To recap: verification gates, clear structure, and deliberate audio pacing turn ideas into master-grade lessons."
+      }
+    ],
+    "character_cues": [
+      {
+        "cue_index": 0,
+        "scene_id": "SCN-01",
+        "start_sec": 0.0,
+        "end_sec": 3.0,
+        "rule_trigger": "intro_gesture",
+        "clip_name": "intro_wave_welcome",
+        "gaze_target": "camera_lens",
+        "head_nod_amplitude": 0.11,
+        "arm_emphasis_scale": 0.85,
+        "speaking_pace_wpm": 132,
+        "return_to_idle_at_sec": 2.2,
+        "rtl_cue_alignment": false
+      },
+      {
+        "cue_index": 1,
+        "scene_id": "SCN-02",
+        "start_sec": 3.0,
+        "end_sec": 6.5,
+        "rule_trigger": "diagram_gaze",
+        "clip_name": "diagram_gaze_point",
+        "gaze_target": "studio_diagram_board",
+        "head_nod_amplitude": 0.11,
+        "arm_emphasis_scale": 0.85,
+        "speaking_pace_wpm": 132,
+        "return_to_idle_at_sec": 5.7,
+        "rtl_cue_alignment": false
+      },
+      {
+        "cue_index": 2,
+        "scene_id": "SCN-03",
+        "start_sec": 6.5,
+        "end_sec": 9.5,
+        "rule_trigger": "diagram_gaze",
+        "clip_name": "diagram_gaze_point",
+        "gaze_target": "studio_diagram_board",
+        "head_nod_amplitude": 0.11,
+        "arm_emphasis_scale": 0.85,
+        "speaking_pace_wpm": 132,
+        "return_to_idle_at_sec": 8.7,
+        "rtl_cue_alignment": false
+      },
+      {
+        "cue_index": 3,
+        "scene_id": "SCN-04",
+        "start_sec": 9.5,
+        "end_sec": 12.0,
+        "rule_trigger": "closing_nod",
+        "clip_name": "summary_nod_close",
+        "gaze_target": "camera_lens",
+        "head_nod_amplitude": 0.11,
+        "arm_emphasis_scale": 0.85,
+        "speaking_pace_wpm": 132,
+        "return_to_idle_at_sec": 11.2,
+        "rtl_cue_alignment": false
+      }
+    ],
+    "audio": {
+      "midi": "projects/PRJ-8CFDEA91/outputs/06_soundtrack.mid",
+      "master_wav": "projects/PRJ-8CFDEA91/outputs/06_soundtrack_master.wav",
+      "subtitles": "projects/PRJ-8CFDEA91/outputs/05_subtitles.srt"
+    },
+    "world_scene": "projects/PRJ-8CFDEA91/outputs/03_studio_scene.gltf"
+  },
+  "status": "READY_FOR_RENDER"
+}

@@ -1,0 +1,24 @@
+{
+  "project_id": "PRJ-E2A6FC59",
+  "task_id": "TSK-CFF564BD",
+  "director": "ZERO",
+  "objective": "Build an AI education module",
+  "created_at": "2026-12-10T23:40:32.431060+00:00",
+  "quality_gates": [
+    "source_references_verified",
+    "visual_identity_locked",
+    "young_master_character_continuity",
+    "narration_sync_validated",
+    "final_qa_passed"
+  ],
+  "workflow_order": [
+    "NOVA",
+    "PIXEL",
+    "ATLAS",
+    "MOTION",
+    "VOX",
+    "EDITOR",
+    "SENTINEL",
+    "PUBLISHER"
+  ]
+}

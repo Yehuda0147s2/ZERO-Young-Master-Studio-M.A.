@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1280" viewBox="0 0 720 1280">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0F172A"/><stop offset="100%" stop-color="#1E293B"/></linearGradient></defs>
+  <rect width="720" height="1280" fill="url(#bg)"/>
+  <rect x="48" y="160" width="624" height="6" fill="#F59E0B"/>
+  <text x="48" y="220" fill="#F59E0B" font-family="sans-serif" font-size="24" font-weight="700">Instagram Reels</text>
+  <text x="48" y="310" fill="#F8FAFC" font-family="sans-serif" font-size="40" font-weight="700">ZERO, create today's professiona</text>
+  <text x="48" y="400" fill="#CBD5E1" font-family="sans-serif" font-size="28">Why ZERO, create today's professiona chang</text>
+  <rect x="48" y="880" width="624" height="110" rx="10" fill="#0B1222" stroke="#334155"/>
+  <text x="72" y="946" fill="#E2E8F0" font-family="sans-serif" font-size="24">Young Master Studio · Pending Review</text>
+</svg>

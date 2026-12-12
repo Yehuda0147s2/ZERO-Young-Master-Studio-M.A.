@@ -1,0 +1,15 @@
+{
+  "project_id": "PRJ-E2A6FC59",
+  "topic": "Build an AI education module",
+  "prepared_by": "NOVA",
+  "generated_at": "2026-12-10T23:40:32.474807+00:00",
+  "verification_status": "local_seed_verified",
+  "sources": [
+    {
+      "id": "SRC-01",
+      "title": "Foundational Educational Outline: Build an AI education module",
+      "license": "Original Studio Synthesis",
+      "access_policy": "permitted"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "audit_id": "AUD-136DD11A",
+  "scope": "project",
+  "project_id": "PRJ-668ED849",
+  "passed": false,
+  "checks": [
+    {
+      "name": "dependencies_core",
+      "category": "dependencies",
+      "ok": true,
+      "detail": "python3 ok; ffmpeg=installed"
+    },
+    {
+      "name": "sqlite_integrity",
+      "category": "database",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "outputs_directory_exists",
+      "category": "files",
+      "ok": true,
+      "detail": "projects/PRJ-668ED849/outputs"
+    },
+    {
+      "name": "gltf_asset_integrity",
+      "category": "3d",
+      "ok": true,
+      "detail": "03_studio_scene.gltf: 6 nodes"
+    },
+    {
+      "name": "audio_wav_integrity",
+      "category": "audio",
+      "ok": true,
+      "detail": "06_soundtrack_master.wav: dur=12.0s rms=-14.4dBFS clipping=False"
+    },
+    {
+      "name": "midi_smf_integrity",
+      "category": "audio",
+      "ok": true,
+      "detail": "06_soundtrack.mid (390 bytes)"
+    },
+    {
+      "name": "character_animation_clips",
+      "category": "animation",
+      "ok": true,
+      "detail": "4 cues verified (invalid=[])"
+    },
+    {
+      "name": "shared_timeline_sync",
+      "category": "timeline",
+      "ok": true,
+      "detail": "4 timeline scenes, duration=12.0s"
+    },
+    {
+      "name": "mp4_export_header",
+      "category": "export",
+      "ok": false,
+      "detail": "Expected .mp4 render not found"
+    }
+  ],
+  "failed_checks": [
+    {
+      "name": "mp4_export_header",
+      "category": "export",
+      "ok": false,
+      "detail": "Expected .mp4 render not found"
+    }
+  ],
+  "created_at": "2026-12-12T07:22:13.455006+00:00"
+}

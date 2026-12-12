@@ -1,0 +1,22 @@
+{
+  "project_id": "PRJ-1267E52C",
+  "status": "READY_FOR_HUMAN_REVIEW",
+  "public_publish_authorized": false,
+  "artifacts": {
+    "research": "projects/PRJ-1267E52C/outputs/01_verified_research.json",
+    "script": "projects/PRJ-1267E52C/outputs/05_narration_script.md",
+    "gltf_scene": "projects/PRJ-1267E52C/outputs/03_studio_scene.gltf",
+    "character_behavior": "projects/PRJ-1267E52C/outputs/04_character_behavior.json",
+    "narration_spec": "projects/PRJ-1267E52C/outputs/05_narration_spec.json",
+    "midi": "projects/PRJ-1267E52C/outputs/06_soundtrack.mid",
+    "soundtrack_wav": "projects/PRJ-1267E52C/outputs/06_soundtrack_master.wav",
+    "subtitles": "projects/PRJ-1267E52C/outputs/05_subtitles.srt",
+    "shared_timeline": "projects/PRJ-1267E52C/outputs/14_shared_timeline.json",
+    "qa_report": "projects/PRJ-1267E52C/outputs/07_qa_report.json",
+    "master_video": "projects/PRJ-1267E52C/outputs/06_master_video.mp4"
+  },
+  "shorts_count": 3,
+  "shorts_manifest": "projects/PRJ-1267E52C/outputs/shorts/shorts_autopilot_manifest.json",
+  "course_id": "CRS-5AEEC44F",
+  "course_json_path": "projects/PRJ-1267E52C/outputs/learning/course_curriculum.json"
+}

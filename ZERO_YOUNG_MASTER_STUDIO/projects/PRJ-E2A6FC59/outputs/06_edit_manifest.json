@@ -1,0 +1,28 @@
+{
+  "project_id": "PRJ-E2A6FC59",
+  "editor": "EDITOR",
+  "assembled_at": "2026-12-10T23:40:34.296159+00:00",
+  "aspect_ratios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "sources": {
+    "visual_identity": "projects/PRJ-E2A6FC59/outputs/02_visual_identity.json",
+    "scene_blueprint": "projects/PRJ-E2A6FC59/outputs/03_scene_blueprint.json",
+    "scene_gltf": "projects/PRJ-E2A6FC59/outputs/03_studio_scene.gltf",
+    "animation_timeline": "projects/PRJ-E2A6FC59/outputs/04_animation_timeline.json",
+    "narration_script": "projects/PRJ-E2A6FC59/outputs/05_narration_script.md",
+    "narration_audio": "projects/PRJ-E2A6FC59/outputs/05_narration_cue.wav",
+    "subtitles_srt": "projects/PRJ-E2A6FC59/outputs/05_subtitles.srt"
+  },
+  "video_output_path": "projects/PRJ-E2A6FC59/outputs/06_studio_preview.mp4",
+  "render_result": {
+    "rendered": true,
+    "codec_video": "h264",
+    "codec_audio": "aac",
+    "resolution": "1280x720",
+    "bytes": 175928
+  },
+  "render_phase_status": "rendered_mp4_ready"
+}

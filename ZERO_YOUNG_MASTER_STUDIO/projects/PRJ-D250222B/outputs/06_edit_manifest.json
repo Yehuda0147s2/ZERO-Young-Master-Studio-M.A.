@@ -1,0 +1,18 @@
+{
+  "project_id": "PRJ-D250222B",
+  "editor": "EDITOR",
+  "assembled_at": "2026-12-10T22:09:03.624578+00:00",
+  "aspect_ratios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "sources": {
+    "visual_identity": "projects/PRJ-D250222B/outputs/02_visual_identity.json",
+    "scene_blueprint": "projects/PRJ-D250222B/outputs/03_scene_blueprint.json",
+    "animation_timeline": "projects/PRJ-D250222B/outputs/04_animation_timeline.json",
+    "narration_script": "projects/PRJ-D250222B/outputs/05_narration_script.md",
+    "subtitles_srt": "projects/PRJ-D250222B/outputs/05_subtitles.srt"
+  },
+  "render_phase_status": "phase1_manifest_ready"
+}

@@ -1,0 +1,92 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-10T00:00:00Z",
+    "component": {
+      "type": "application",
+      "name": "zero-young-master-studio",
+      "version": "0.2.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "platform",
+      "name": "python",
+      "version": ">=3.11",
+      "licenses": [{ "license": { "id": "PSF-2.0" } }],
+      "scope": "required"
+    },
+    {
+      "type": "library",
+      "name": "sqlite3",
+      "version": "stdlib",
+      "licenses": [{ "license": { "name": "Public Domain" } }],
+      "scope": "required"
+    },
+    {
+      "type": "application",
+      "name": "llama.cpp",
+      "version": "external-optional",
+      "licenses": [{ "license": { "id": "MIT" } }],
+      "scope": "optional"
+    },
+    {
+      "type": "library",
+      "name": "llama-cpp-python",
+      "version": "optional",
+      "licenses": [{ "license": { "id": "MIT" } }],
+      "scope": "optional"
+    },
+    {
+      "type": "library",
+      "name": "typer",
+      "version": ">=0.12.0",
+      "licenses": [{ "license": { "id": "MIT" } }],
+      "scope": "optional"
+    },
+    {
+      "type": "library",
+      "name": "pydantic",
+      "version": ">=2.6.0",
+      "licenses": [{ "license": { "id": "MIT" } }],
+      "scope": "optional"
+    },
+    {
+      "type": "library",
+      "name": "SQLAlchemy",
+      "version": ">=2.0.25",
+      "licenses": [{ "license": { "id": "MIT" } }],
+      "scope": "optional"
+    },
+    {
+      "type": "library",
+      "name": "pytest",
+      "version": ">=8.0.0",
+      "licenses": [{ "license": { "id": "MIT" } }],
+      "scope": "optional"
+    },
+    {
+      "type": "library",
+      "name": "ruff",
+      "version": ">=0.3.0",
+      "licenses": [{ "license": { "id": "MIT" } }],
+      "scope": "optional"
+    },
+    {
+      "type": "library",
+      "name": "mypy",
+      "version": ">=1.8.0",
+      "licenses": [{ "license": { "id": "MIT" } }],
+      "scope": "optional"
+    }
+  ]
+}
