@@ -40,7 +40,6 @@ def run_factory_video(topic: str, as_json: bool = False) -> int:
     return 0
 
 
-
 def run_factory_styles(as_json: bool = False) -> int:
     """List deterministic FFmpeg looks available in the local video studio."""
     from factory.video_studio import list_style_profiles
