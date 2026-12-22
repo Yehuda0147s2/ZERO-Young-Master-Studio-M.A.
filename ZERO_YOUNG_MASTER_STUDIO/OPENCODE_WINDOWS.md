@@ -34,7 +34,7 @@ From the repository root:
 opencode
 ```
 
-OpenCode reads the project configuration in ZERO_YOUNG_MASTER_STUDIO/.opencode/ and discovers the custom agents and skills. In OpenCode, use the built-in build agent for repository implementation, or select zero-director for production planning.
+OpenCode reads the repository-root .opencode/ configuration and discovers the custom agents and skills. In OpenCode, use the built-in build agent for repository implementation, or select zero-director for production planning.
 
 ## ZERO video commands
 Run from the repository root:
