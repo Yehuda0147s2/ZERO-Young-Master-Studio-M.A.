@@ -1,5 +1,10 @@
 # Changelog
 
+## [Unreleased] — OpenCode + Video Studio foundation
+- Added project-scoped OpenCode configuration, production/editor/architecture/QA agents, and a video-remake skill.
+- Added Windows PowerShell setup helper and local Ollama/OpenCode guide; model downloads remain explicit and manual.
+- Added deterministic FFmpeg style profiles, a guarded video-remake CLI command, manifest output, and unit tests. This is color/edit processing, not generative video style transfer.
+
 ## [2.0.1] — 2026-12-12 (Phase 2 — Branching, Security & Packaging Stabilization)
 ### Security & Packaging
 - **Python Packaging & Metadata (`pyproject.toml`, `core/config.py`, `sbom.json`):** Synchronized version `2.0.1` across Python, CycloneDX SBOM, `package.json`, CLI `--version`, and docs; added explicit package discovery for all 13 ZERO modules (`cli` through `integrations`) plus SQL migration (`memory/migrations/*.sql`) and prompt (`agents/prompts/*.md`) package data.

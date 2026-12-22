@@ -6,6 +6,25 @@
 
 ZERO `2.0.1` stabilizes the 25-agent creative ecosystem (`10 Core Directors + 15 Specialist Agents`) with hardened Python packaging (`setuptools` discovery across all 13 active packages + SQL migrations + prompt markdown data), strict TypeScript/Python CLI argument allowlists, localhost-bound Express bridge authentication, cookie-backed artifact media security, HTML presentation escaping, and automated CI workflows.
 
+## Windows + OpenCode (Local Models)
+
+See [OPENCODE_WINDOWS.md](OPENCODE_WINDOWS.md) for the complete Windows setup. The optional helper is:
+
+```powershell
+.\ZERO_YOUNG_MASTER_STUDIO\scripts\setup-opencode-windows.ps1 -InstallOllama -InstallOpenCode
+```
+
+From the repository root, start `opencode`. Ollama models are discovered locally; choose one already installed with `/models`. ZERO does not download model weights automatically.
+
+Video style tools:
+
+```powershell
+python .\ZERO_YOUNG_MASTER_STUDIO\zero factory styles
+python .\ZERO_YOUNG_MASTER_STUDIO\zero factory remake "C:\Media\source.mp4" --style cinematic
+```
+
+These initial looks are deterministic FFmpeg color/edit treatments. Generative video transformation requires a separately installed and configured local workflow. Outputs remain in `ZERO_YOUNG_MASTER_STUDIO/output/` and require human review.
+
 ## Linux Installation (Python CLI Core)
 
 ```bash

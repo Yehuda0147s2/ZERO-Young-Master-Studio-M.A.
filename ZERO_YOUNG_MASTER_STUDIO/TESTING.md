@@ -24,6 +24,8 @@ Suites cover:
 - `tests/integration/test_v200_end_to_end.py`
 - `tests/system/test_cli_end_to_end.py`
 
+New video studio unit suite: `tests/unit/test_video_studio.py` (included by unittest discovery).
+
 ## 2. TypeScript Pure Logic & CLI Parser Suites (`node --test`)
 ```bash
 npx --yes tsx --test src/lib/*.test.ts
