@@ -38,3 +38,54 @@ def run_factory_video(topic: str, as_json: bool = False) -> int:
         )
         print(f"  Artifacts directory: {project.workspace_path}/outputs")
     return 0
+
+
+
+def run_factory_styles(as_json: bool = False) -> int:
+    """List deterministic FFmpeg looks available in the local video studio."""
+    from factory.video_studio import list_style_profiles
+
+    styles = list_style_profiles()
+    if as_json:
+        print(json.dumps({"styles": styles, "renderer": "FFmpeg", "generative": False}, indent=2))
+    else:
+        print("ZERO Video Studio — deterministic FFmpeg looks")
+        for item in styles:
+            print(f"  {item['style']}: {item['description']}")
+        print("Note: these are color/edit treatments, not generative style transfer.")
+    return 0
+
+
+def run_factory_remake(
+    source: str,
+    *,
+    style: str = "cinematic",
+    output: str | None = None,
+    crf: int = 20,
+    as_json: bool = False,
+) -> int:
+    """Render a new styled derivative from a user-supplied local video."""
+    from pathlib import Path
+
+    from core.config import load_config
+    from factory.video_studio import render_style_variant
+
+    config = load_config()
+    source_path = Path(source).expanduser()
+    output_path = Path(output) if output else Path(f"{source_path.stem}_{style}.mp4")
+    result = render_style_variant(
+        source_path=source_path,
+        output_path=output_path,
+        style=style,
+        cwd=config.root_dir,
+        crf=crf,
+    )
+    if as_json:
+        print(json.dumps(result, indent=2))
+    elif result.get("rendered"):
+        print(f"Video style variant rendered: {result['output']}")
+        print(f"Manifest: {result['manifest']}")
+        print("Approval: PENDING_REVIEW (publishing is not authorized).")
+    else:
+        print(f"Video render unavailable: {result.get('reason')} — {result.get('detail', '')}")
+    return 0 if result.get("rendered") else 1
