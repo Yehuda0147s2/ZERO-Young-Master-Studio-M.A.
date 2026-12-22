@@ -64,7 +64,7 @@ from cli.commands.ecosystem import (
     run_world_templates,
 )
 from cli.commands.evolution import run_evolution_inspect, run_evolution_test
-from cli.commands.factory import run_factory_research, run_factory_video
+from cli.commands.factory import run_factory_research, run_factory_video, run_factory_styles, run_factory_remake
 from cli.commands.init import run_init
 from cli.commands.memory import run_memory_inspect, run_memory_search
 from cli.commands.ollama import (
@@ -306,6 +306,12 @@ def build_parser() -> argparse.ArgumentParser:
     fac_res.add_argument("topic", help="Research topic.")
     fac_vid = fac_sub.add_parser("video", help="Run full multi-agent pre-production pipeline.")
     fac_vid.add_argument("topic", help="Video production topic.")
+    fac_sub.add_parser("styles", help="List deterministic local FFmpeg video looks.")
+    fac_remake = fac_sub.add_parser("remake", help="Create a styled MP4 derivative from a local source video.")
+    fac_remake.add_argument("input", help="Path to a source video file.")
+    fac_remake.add_argument("--style", choices=["cinematic", "noir", "cyberpunk", "vintage", "documentary", "music-video", "anime-inspired"], default="cinematic")
+    fac_remake.add_argument("--output", default=None, help="Output MP4 path (relative paths are placed inside output/).")
+    fac_remake.add_argument("--crf", type=int, default=20, help="H.264 quality setting (16-28).")
 
     # ZERO 2.0 Autonomous Production Ecosystem Commands
     dir_p = sub.add_parser("director", help="14-stage autonomous production director & recovery.")
@@ -655,6 +661,10 @@ def main(argv: Sequence[str] | None = None) -> int:
                 return run_factory_research(args.topic, as_json=as_json)
             if args.factory_cmd == "video":
                 return run_factory_video(args.topic, as_json=as_json)
+            if args.factory_cmd == "styles":
+                return run_factory_styles(as_json=as_json)
+            if args.factory_cmd == "remake":
+                return run_factory_remake(args.input, style=args.style, output=args.output, crf=args.crf, as_json=as_json)
             parser.parse_args(["factory", "--help"])
             return 0
         if cmd == "director":
