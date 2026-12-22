@@ -2,7 +2,6 @@
   "$schema": "https://opencode.ai/config.json",
   "default_agent": "build",
   "instructions": [
-    "AGENTS.md",
     "ZERO_YOUNG_MASTER_STUDIO/AGENTS.md",
     "ZERO_YOUNG_MASTER_STUDIO/VIDEO_STUDIO.md"
   ]
