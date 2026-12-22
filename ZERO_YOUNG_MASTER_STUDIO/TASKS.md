@@ -1,5 +1,14 @@
 # TASKS.md — ZERO 2.0 Verification & Backlog Ledger
 
+## OpenCode + Video Studio development branch (validation pending)
+- [x] Add project OpenCode config, specialist agents, and video-remake skill.
+- [x] Add Windows setup helper and local Ollama/OpenCode instructions without automatic model downloads.
+- [x] Add deterministic FFmpeg style catalog, output manifest, and CLI commands (`factory styles`, `factory remake`).
+- [x] Add unit tests for style catalog, invalid styles, source overwrite protection, and output-directory confinement.
+- [ ] Run the complete Python test suite and Windows smoke tests on a Windows host; no test pass is claimed yet.
+- [ ] Add optional ComfyUI, Whisper.cpp, Blender, and OpenCV adapters after runtime capability probes and license checks.
+- [ ] Add a renderer-independent multi-shot timeline/EDL schema and scene-level style-transfer workflows.
+
 ## Verified v2.0.1 Phase 2 (Branching, Security & Packaging)
 - [x] Stabilization branch `zero-2.0.1-stabilization` created inside `ZERO_YOUNG_MASTER_STUDIO/` preserving `main`
 - [x] Synchronized `2.0.1` metadata across `pyproject.toml`, `core/config.py`, `sbom.json`, `package.json`, `README.md`, and CLI `--version`
