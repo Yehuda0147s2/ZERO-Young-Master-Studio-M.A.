@@ -64,7 +64,12 @@ from cli.commands.ecosystem import (
     run_world_templates,
 )
 from cli.commands.evolution import run_evolution_inspect, run_evolution_test
-from cli.commands.factory import run_factory_research, run_factory_video, run_factory_styles, run_factory_remake
+from cli.commands.factory import (
+    run_factory_remake,
+    run_factory_research,
+    run_factory_styles,
+    run_factory_video,
+)
 from cli.commands.init import run_init
 from cli.commands.memory import run_memory_inspect, run_memory_search
 from cli.commands.ollama import (
